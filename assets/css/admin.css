@@ -1,0 +1,293 @@
+/* AI Post Automation Admin Styles */
+
+.ai-post-automation-generate,
+.ai-post-automation-history,
+.ai-post-automation-bulk {
+    max-width: 800px;
+}
+
+.ai-post-automation-generate h2,
+.ai-post-automation-history h2,
+.ai-post-automation-bulk h2 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+/* Stats boxes */
+.stats-boxes {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.stats-box {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    min-width: 120px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.stats-box h3 {
+    margin: 0 0 5px 0;
+    font-size: 28px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.stats-box p {
+    margin: 0;
+    color: #646970;
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+/* Status badges */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.status-pending {
+    background-color: #f0b849;
+}
+
+.status-completed {
+    background-color: #00a32a;
+}
+
+.status-failed {
+    background-color: #d63638;
+}
+
+.status-done {
+    background-color: #646970;
+}
+
+.status-scheduled {
+    background-color: #0073aa;
+}
+
+/* Form styling */
+.form-table th {
+    width: 150px;
+}
+
+.form-table textarea {
+    resize: vertical;
+}
+
+/* Generation result styling */
+#generation-result {
+    margin-top: 20px;
+}
+
+#generation-result .notice {
+    margin: 0;
+}
+
+#generation-result .notice p {
+    margin: 8px 0;
+}
+
+/* Bulk results */
+#bulk-results {
+    margin-top: 20px;
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #c3c4c7;
+    padding: 10px;
+    background: #f6f7f7;
+}
+
+#bulk-results .notice {
+    margin: 5px 0;
+    padding: 8px 12px;
+}
+
+/* Spinner styling */
+.spinner.is-active {
+    float: none;
+    margin-left: 10px;
+    display: inline-block;
+    visibility: visible;
+}
+
+/* Button improvements */
+.button.mark-done-btn {
+    background: #646970;
+    border-color: #646970;
+    color: #fff;
+}
+
+.button.mark-done-btn:hover {
+    background: #3c434a;
+    border-color: #3c434a;
+}
+
+.button.mark-done-btn:disabled {
+    background: #dcdcde !important;
+    border-color: #dcdcde !important;
+    color: #a7aaad !important;
+}
+
+/* Table improvements */
+.wp-list-table .status-badge {
+    display: inline-block;
+}
+
+.wp-list-table td {
+    vertical-align: middle;
+}
+
+/* Settings page */
+.form-table input[type="password"] {
+    width: 300px;
+}
+
+.form-table .description a {
+    text-decoration: none;
+}
+
+.form-table .description a:hover {
+    text-decoration: underline;
+}
+
+/* Tab content */
+.tab-content {
+    margin-top: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .stats-boxes {
+        flex-direction: column;
+    }
+    
+    .stats-box {
+        margin-bottom: 10px;
+    }
+    
+    .form-table th,
+    .form-table td {
+        display: block;
+        width: 100%;
+    }
+    
+    .form-table th {
+        border-bottom: none;
+        padding-bottom: 5px;
+    }
+    
+    .form-table td {
+        padding-top: 5px;
+    }
+}
+
+/* Success animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.notice.notice-success {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Loading states */
+.button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Progress indicators */
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background-color: #f0f0f1;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #00a32a;
+    transition: width 0.3s ease;
+    border-radius: 10px;
+}
+
+/* Topic counter */
+#topic-counter {
+    font-weight: 600;
+    color: #0073aa;
+}
+
+/* Error styling improvements */
+.notice.notice-error p {
+    word-wrap: break-word;
+}
+
+/* Settings form improvements */
+.ai-post-automation-settings {
+    max-width: 600px;
+}
+
+.ai-post-automation-settings .form-table {
+    margin-top: 20px;
+}
+
+.ai-post-automation-settings h2 {
+    border-bottom: 1px solid #c3c4c7;
+    padding-bottom: 10px;
+}
+
+/* Admin menu icon styling */
+.toplevel_page_ai-post-automation .wp-menu-image::before {
+    font-family: dashicons;
+    content: "\f564";
+}
+
+/* Accessibility improvements */
+.button:focus,
+.button:focus-visible {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+.form-table input:focus,
+.form-table textarea:focus,
+.form-table select:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .stats-box {
+        background: #1d2327;
+        border-color: #3c434a;
+    }
+    
+    .stats-box h3 {
+        color: #f0f0f1;
+    }
+    
+    .stats-box p {
+        color: #a7aaad;
+    }
+    
+    #bulk-results {
+        background: #1d2327;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+}
